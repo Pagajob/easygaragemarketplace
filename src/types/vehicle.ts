@@ -1,0 +1,59 @@
+export interface Vehicle {
+  _id: string;
+  organization_id: string;
+  plate: string;
+  vin: string;
+  make: string;
+  model: string;
+  year: number;
+  fuel_type: string;
+  horsepower: number;
+  mileage: number;
+  status: string;
+  financing_type?: string;
+  purchase_price?: number;
+  purchase_date?: string;
+  monthly_insurance?: number;
+  down_payment?: number;
+  monthly_payment?: number;
+  residual_value?: number;
+  monthly_rent?: number;
+  deposit_paid?: number;
+  owner_name: string;
+  owner_price_24h?: number;
+  owner_price_weekend?: number;
+  insurance_provider?: string;
+  insurance_expiry?: string;
+  registration_expiry?: string;
+  monthly_charges?: number;
+  damages?: string;
+  unlimited_km: boolean;
+  daily_km_included: number;
+  price_per_extra_km: number;
+  min_driver_age: number;
+  min_license_years: number;
+  price_24h: number;
+  price_weekend: number;
+  deposit: number;
+  deposit_rsv?: number;
+  photo_url?: string;
+  notes?: string;
+  published_on_marketplace: boolean;
+  marketplace_city?: string;
+  marketplace_description?: string;
+  marketplace_features?: string[];
+  marketplace_images?: string[];
+  marketplace_published_at?: string;
+}
+
+export interface BookingRequest {
+  vehicleId: string;
+  startDate: string;
+  endDate: string;
+  customerName: string;
+  customerEmail: string;
+  customerPhone: string;
+  licenseNumber: string;
+  licenseYears: number;
+  totalPrice: number;
+}
